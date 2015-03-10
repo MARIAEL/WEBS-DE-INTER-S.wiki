@@ -10,3 +10,4 @@ Para buscar códigos en php.
 #http://www.guadalinex.com/guadapedia/index.php/Arranque_con_par%C3%A1metros_especiales  
 Para instalar Guadalinex en Virtualbox
 
+#http://bootsnipp.com/  
