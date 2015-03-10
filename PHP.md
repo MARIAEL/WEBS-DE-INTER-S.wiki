@@ -11,3 +11,6 @@ Para buscar códigos en php.
 Para instalar Guadalinex en Virtualbox
 
 #http://bootsnipp.com/  
+
+#http://www.layoutit.com/  
+Para crear una página web a bloques.  
