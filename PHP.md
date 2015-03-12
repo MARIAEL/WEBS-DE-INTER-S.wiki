@@ -14,3 +14,6 @@ Para instalar Guadalinex en Virtualbox
 
 #http://www.layoutit.com/  
 Para crear una página web a bloques.  
+
+#phpmailer.worxware.com  
+Para descargarse clases para importar mails  
