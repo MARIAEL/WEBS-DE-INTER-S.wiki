@@ -17,3 +17,6 @@ Para crear una página web a bloques.
 
 #phpmailer.worxware.com  
 Para descargarse clases para importar mails  
+
+#http://www.genbetadev.com/  
+Para buscar librerías en php.  
