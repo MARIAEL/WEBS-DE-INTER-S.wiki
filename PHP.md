@@ -20,3 +20,7 @@ Para descargarse clases para importar mails
 
 #http://www.genbetadev.com/  
 Para buscar librerías en php.  
+
+#http://davidwalsh.name/php-notifications
+
+Para entender libreria de parsel.  
